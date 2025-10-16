@@ -68,7 +68,7 @@ $tema = "https://cdn.jsdelivr.net/npm/govbr-ds@3.7.0/dist/dsgov.min.css"; ?>
 
 <body>
     <header>
-        <h1>Centro Integrado de Proteção Digital</h1>
+        <h1>Notícias</h1>
     </header>
     <main><?php while ($linha = $lista->fetch_assoc()) { ?><article>
                 <h2><?php echo $linha["titulo"]; ?></h2>

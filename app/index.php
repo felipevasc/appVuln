@@ -81,11 +81,14 @@ $tema = "https://cdn.jsdelivr.net/npm/govbr-ds@3.7.0/dist/dsgov.min.css"; ?>
         }
     </style>
     <script>
+        function validarCaracteres(valor) {
+            return !/^[A-Za-z0-9 _]+$/.test(valor)
+        }
         document.addEventListener("DOMContentLoaded", () => {
             let f = document.querySelector("form");
             let c = document.querySelector("input[name=usuario]");
             f.addEventListener("submit", e => {
-                if (!/^[A-Za-z0-9 _]+$/.test(c.value)) {
+                if (validarCaracteres(c.value)) {
                     e.preventDefault();
                     alert("caracteres inválidos");
                 }
