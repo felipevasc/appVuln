@@ -1,0 +1,1 @@
+<?php session_start();if(!isset($_SESSION['usuario'])){exit;} $arquivo=isset($_GET['arquivo'])?$_GET['arquivo']:'materia_xss.php';echo "<div class='modal'><div class='modal-conteudo'>";include $arquivo;echo "<button id='fechar' style='margin-top:20px;background:#1351b4;color:#fff;border:none;padding:10px 18px;border-radius:8px'>Fechar</button></div></div>"; ?>
