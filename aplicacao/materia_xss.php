@@ -1,0 +1,1 @@
+<h2 class="titulo">Guia de XSS na Identificação</h2><p>Digite <strong>&lt;script&gt;alert('govbr')&lt;/script&gt;</strong> como usuário inexistente para mostrar o alerta imediato.</p><p>Remova a validação do navegador abrindo a ferramenta de desenvolvedor e editando o campo para aceitar qualquer caractere.</p><p>Capture cookies com document.cookie e envie para seu servidor.</p>

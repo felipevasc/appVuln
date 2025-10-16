@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  banco:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: raiz123!
+      MYSQL_DATABASE: portal
+      MYSQL_USER: portal
+      MYSQL_PASSWORD: portal123
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - 33060:3306
+  aplicacao:
+    build: ./aplicacao
+    depends_on:
+      - banco
+    ports:
+      - 8080:80
+  lateral:
+    build: ./lateral
+    ports:
+      - 2222:22
